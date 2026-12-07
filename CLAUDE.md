@@ -37,6 +37,12 @@ docker run --name folyd -p 5000:5000 -v `pwd`:/source folyd.com:latest
 ### Deployment
 The site deploys automatically via GitHub Actions on push to master. The `deploy.sh` script builds the site and pushes to the `gh-pages` branch.
 
+### 2d2d magazine (folyd.com/2d2d)
+`2d2d/` holds the source of 《TO-D 杂志》 (imported from github.com/zineland/2d2d), built with [zine](https://github.com/zineland/zine) v0.13.0 — not Lektor. `deploy.sh` downloads the zine binary and builds it into `/tmp/dist/2d2d` after the Lektor build.
+- `site.url` in `2d2d/zine.toml` is `https://folyd.com/2d2d`; zine rewrites root-relative links (`/static/...`, `/about`) to that prefix at build time, so keep links in content root-relative.
+- zine v0.13 misses a few cases under a sub-path: `theme.background_image` (hence the absolute URL), `<source src>` (put `src` on `<video>` instead), and the built-in RSS `<link rel="alternate">` (fixed by a `sed` in `deploy.sh`).
+- Preview locally: `zine serve 2d2d` (serves at root; links are not prefixed in serve mode).
+
 ## Architecture
 
 ### Lektor Structure

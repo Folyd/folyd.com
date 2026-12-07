@@ -1,0 +1,55 @@
+
+[site]
+url = "https://folyd.com/2d2d"
+name = "TO-D 杂志"
+description = "专注于探讨全球 To-D 领域相关产品、创业公司、融资等资讯的专栏杂志。"
+edit_url = "https://github.com/zineland/2d2d/edit/main"
+social_image = "/static/2d2d.png"
+locale = "zh"
+menu = [
+  { name = "关于", url = "/about" },
+  { name = "博客", url = "/blog" },
+  { name = "读者好评", url = "/review" },
+  { name = "赞助", url = "/sponsor" },
+  { name = "GitHub", url = "https://github.com/zineland/2d2d" },
+]
+
+[authors]
+folyd = { avatar = "/static/avatar/folyd.jpg", editor = true, bio = """
+<p class="text-center">
+《TO-D 杂志》责任编辑，目前就职于字节跳动
+</p>
+
+> 申明：个人文章仅代表个人观点，与雇主无关。
+
+可以通过如下方式联系到我：
+- [博客](https://folyd.com)
+- [GitHub](https://github.com/folyd)
+- [Twitter](https://twitter.com/_hisriver)
+- [Telegram](https://t.me/hisriver)
+""" }
+tianzhou = { avatar = "/static/avatar/tianzhou.jpg", bio = """
+<p class="text-center">
+bytebase.com 首席涂鸦官
+</p>
+
+> 申明：个人文章代表不了公司观点。
+
+可以通过如下方式联系到我：
+- [GitHub](https://github.com/tianzhou)
+- [Twitter](https://twitter.com/tianzhouchen)
+""" }
+
+
+[theme]
+primary_color = "#ffb52f"
+main_color = "#000"
+link_color = "#e07312"
+# zine v0.13 does not rewrite root-relative background URLs under a sub-path site, so use an absolute URL.
+background_image = "https://folyd.com/2d2d/static/pattern.svg"
+head_template = "templates/head.html"
+footer_template = "templates/footer.html"
+article_extend_template = "templates/article-extend.html"
+
+[markdown]
+highlight_theme = "ayu-light"
