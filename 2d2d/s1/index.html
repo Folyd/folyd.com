@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="theme-color" content="#ffb52f">
+    <meta name="zine-version" content="0.13.0"/>
+    <title>第一季</title>
+<meta name="description" content="这是 《TO-D 杂志》的第一季，前九篇文章最初都是发布在字节跳动内网的，里面可能涉及到一些和字节相关的内容，比如字节内部的 IT Service 小程序、字节内部使用 Consul 等，其他也没有什么涉及字节安全合规的内容，所以我都是尽可能把原文一字没改的发表出来了。最后一篇主要讲我为什么要写《TO-D 杂志》。欢迎大家阅读，多多转发分享！">
+<meta property="og:type" content="website">
+<meta property="og:title" content="第一季">
+<meta property="og:description" content="这是 《TO-D 杂志》的第一季，前九篇文章最初都是发布在字节跳动内网的，里面可能涉及到一些和字节相关的内容，比如字节内部的 IT Service 小程序、字节内部使用 Consul 等，其他也没有什么涉及字节安全合规的内容，所以我都是尽可能把原文一字没改的发表出来了。最后一篇主要讲我为什么要写《TO-D 杂志》。欢迎大家阅读，多多转发分享！">
+<meta name="twitter:title" content="第一季">
+<meta name="twitter:description" content="这是 《TO-D 杂志》的第一季，前九篇文章最初都是发布在字节跳动内网的，里面可能涉及到一些和字节相关的内容，比如字节内部的 IT Service 小程序、字节内部使用 Consul 等，其他也没有什么涉及字节安全合规的内容，所以我都是尽可能把原文一字没改的发表出来了。最后一篇主要讲我为什么要写《TO-D 杂志》。欢迎大家阅读，多多转发分享！">
+<meta property="og:url" content="https://folyd.com/2d2d/s1">
+<meta property="twitter:url" content="https://folyd.com/2d2d/s1">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://folyd.com/2d2d/static/2d2d.png">
+<meta name="twitter:image" content="https://folyd.com/2d2d/static/2d2d.png">
+<link rel="icon" type="image/png" href="/favicon.ico">
+    <link rel="stylesheet" href="https://folyd.com/2d2d/static/footer.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PFMPLGGJHQ"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+    gtag('config', 'G-PFMPLGGJHQ');
+</script><link rel="stylesheet" href="https://folyd.com/2d2d/static/zine.css">
+    <link rel="alternate" type="application/atom+xml" title="TO-D 杂志 RSS" href="https://folyd.com/2d2d/feed.xml">
+    <style>
+    :root {
+        --primary-color: #ffb52f;
+        --main-color: #000;
+        --link-color: #e07312;
+        --secondary-color: #eff3f7;
+    }
+    </style>
+</head>
+
+<body class="h-full bg-secondary">
+    <div class="zine-header bg-primary text-main font-bold text-center z-0"
+        style="background-image: url('https://folyd.com/2d2d/static/pattern.svg')">
+    <header class="p-8 md:p-10">
+            <div class="zine-brand text-4xl lg:text-5xl">
+                <a href="https://folyd.com/2d2d/">TO-D 杂志</a>
+            </div>
+            <ul class="zine-menu">
+                <li class="inline-block mt-6 mx-5 text-base hover:underline">
+                    <a href="https://folyd.com/2d2d/about">关于</a>
+                </li>
+                <li class="inline-block mt-6 mx-5 text-base hover:underline">
+                    <a href="https://folyd.com/2d2d/blog">博客</a>
+                </li>
+                <li class="inline-block mt-6 mx-5 text-base hover:underline">
+                    <a href="https://folyd.com/2d2d/review">读者好评</a>
+                </li>
+                <li class="inline-block mt-6 mx-5 text-base hover:underline">
+                    <a href="https://folyd.com/2d2d/sponsor">赞助</a>
+                </li>
+                <li class="inline-block mt-6 mx-5 text-base hover:underline">
+                    <a href="https://github.com/zineland/2d2d">GitHub</a>
+                </li>
+                </ul>
+        </header>
+        <div class="zine-space w-full h-32 md:h-36 lg:h-44 xl:h-48 2xl:h-56"></div>
+    </div>
+    <main
+        class="pb-10 -translate-y-32 lg:-translate-y-36 xl:-translate-y-44 2xl:-translate-y-56 mx-auto sm:max-w-scree-md md:max-w-screen-lg">
+        <div class="p-4 md:p-8 mx-4 my-6 bg-white shadow-xl shadow-slate-700/10 ring-1 ring-gray-900/5">
+    <div class="text-center my-16">
+    <div class="mx-auto inline-block">
+    <span
+        class="zine-diamond text-2xl before:block before:absolute before:-inset-1 before:-skew-y-3 before:bg-primary relative block">
+        <div class="first-letter:text-4xl first-letter:font-bold relative text-main px-14">第一季</div>
+    </span>
+    </div>
+
+    </div>
+    <div class="max-w-prose mx-auto">
+        <a class="absolute top-5 right-10 p-2 rounded hover:bg-gray-200"
+            href="https://github.com/zineland/2d2d/edit/main/content/issue-1/intro.md">
+            <img src="https://folyd.com/2d2d/static/edit.svg" alt="edit">
+        </a>
+        <div class="prose my-8 md:mx-8"><h2 id="前言" class="toc-item group scroll-mt-20">
+    前言
+    <a href="#前言" class="ml-2 inline-block opacity-0 border-0 group-hover:opacity-100"
+        aria-label="Anchor">
+        <div
+            class="w-6 h-6 text-slate-400 ring-1 ring-slate-900/5 rounded-md shadow-sm flex items-center justify-center hover:ring-slate-900/10 hover:shadow hover:text-slate-700">
+            <svg width="12" height="12" fill="none" aria-hidden="true">
+                <path d="M3.75 1v10M8.25 1v10M1 3.75h10M1 8.25h10" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round">
+                </path>
+            </svg>
+        </div>
+    </a>
+</h2>
+<p>这是 《TO-D 杂志》的第一季，前九篇文章最初都是发布在字节跳动内网的，里面可能涉及到一些和字节相关的内容，比如字节内部的 <code>IT Service</code> 小程序、字节内部使用 <code>Consul</code> 等，其他也没有什么涉及字节安全合规的内容，所以我都是尽可能把原文一字没改的发表出来了。最后一篇主要讲我为什么要写《TO-D 杂志》。欢迎大家阅读，多多转发分享！</p>
+</div>
+        <div class="relative pt-6 pb-4 sm:px-8 transition ease-in-out sm:hover:scale-110 duration-500 border-gray-200">
+            <a class="group" href="https://folyd.com/2d2d/s1/retool">
+            <div class="zine-cover relative">
+                    <span class="absolute top-4 right-4 text-white text-2xl font-bold"
+                        style="color: #eee; text-shadow: 1px 1px 2px #000">
+                        No. 1
+                    </span>
+                    <img class="z-0 w-full max-h-52 md:max-h-72 object-cover" loading="lazy" src="https://folyd.com/2d2d/static/s1/1/retool.png" alt="Retool: Raising less money at lower valuations" />
+                </div>
+                <div class="mt-4 text-2xl text-black">
+                    <div
+                        class="zine-card-title mb-2 font-bold line-clamp-2 group-hover:underline decoration-8 underline-offset-1 decoration-primary">
+                        Retool: Raising less money at lower valuations
+                    </div>
+                </div>
+            </a>
+            <div class="flex items-center justify-between text-base text-gray-500">
+                <span class="zine-card-date">2021-12-23</span>
+                <div class="flex items-center">
+    <a class="inline-flex items-center px-2 py-1 !text-gray-500 rounded hover:bg-gray-200 hover:!no-underline" href="https://folyd.com/2d2d/@folyd">
+        <img class="!m-0 !p-1 w-7 h-7 rounded-full object-cover" src="https://folyd.com/2d2d/static/avatar/folyd.jpg" alt="avatar" loading="lazy">
+        <span>
+            Folyd
+            </span>
+    </a>
+    </div>
+
+            </div>
+        </div>
+        <hr>
+        <div class="relative pt-6 pb-4 sm:px-8 transition ease-in-out sm:hover:scale-110 duration-500 border-gray-200">
+            <a class="group" href="https://folyd.com/2d2d/s1/cncf">
+            <div class="zine-cover relative">
+                    <span class="absolute top-4 right-4 text-white text-2xl font-bold"
+                        style="color: #eee; text-shadow: 1px 1px 2px #000">
+                        No. 2
+                    </span>
+                    <img class="z-0 w-full max-h-52 md:max-h-72 object-cover" loading="lazy" src="https://folyd.com/2d2d/static/s1/2/specs.png" alt="CNCF 的愿景：技术变革与对抗熵增" />
+                </div>
+                <div class="mt-4 text-2xl text-black">
+                    <div
+                        class="zine-card-title mb-2 font-bold line-clamp-2 group-hover:underline decoration-8 underline-offset-1 decoration-primary">
+                        CNCF 的愿景：技术变革与对抗熵增
+                    </div>
+                </div>
+            </a>
+            <div class="flex items-center justify-between text-base text-gray-500">
+                <span class="zine-card-date">2021-12-29</span>
+                <div class="flex items-center">
+    <a class="inline-flex items-center px-2 py-1 !text-gray-500 rounded hover:bg-gray-200 hover:!no-underline" href="https://folyd.com/2d2d/@folyd">
+        <img class="!m-0 !p-1 w-7 h-7 rounded-full object-cover" src="https://folyd.com/2d2d/static/avatar/folyd.jpg" alt="avatar" loading="lazy">
+        <span>
+            Folyd
+            </span>
+    </a>
+    </div>
+
+            </div>
+        </div>
+        <hr>
+        <div class="relative pt-6 pb-4 sm:px-8 transition ease-in-out sm:hover:scale-110 duration-500 border-gray-200">
+            <a class="group" href="https://folyd.com/2d2d/s1/hashicorp">
+            <div class="zine-cover relative">
+                    <span class="absolute top-4 right-4 text-white text-2xl font-bold"
+                        style="color: #eee; text-shadow: 1px 1px 2px #000">
+                        No. 3
+                    </span>
+                    <img class="z-0 w-full max-h-52 md:max-h-72 object-cover" loading="lazy" src="https://folyd.com/2d2d/static/s1/3/ipo.png" alt="时势造英雄-HashiCorp" />
+                </div>
+                <div class="mt-4 text-2xl text-black">
+                    <div
+                        class="zine-card-title mb-2 font-bold line-clamp-2 group-hover:underline decoration-8 underline-offset-1 decoration-primary">
+                        时势造英雄-HashiCorp
+                    </div>
+                </div>
+            </a>
+            <div class="flex items-center justify-between text-base text-gray-500">
+                <span class="zine-card-date">2022-01-06</span>
+                <div class="flex items-center">
+    <a class="inline-flex items-center px-2 py-1 !text-gray-500 rounded hover:bg-gray-200 hover:!no-underline" href="https://folyd.com/2d2d/@folyd">
+        <img class="!m-0 !p-1 w-7 h-7 rounded-full object-cover" src="https://folyd.com/2d2d/static/avatar/folyd.jpg" alt="avatar" loading="lazy">
+        <span>
+            Folyd
+            </span>
+    </a>
+    </div>
+
+            </div>
+        </div>
+        <hr>
+        <div class="relative pt-6 pb-4 sm:px-8 transition ease-in-out sm:hover:scale-110 duration-500 border-gray-200">
+            <a class="group" href="https://folyd.com/2d2d/s1/kong-vs-apisix">
+            <div class="zine-cover relative">
+                    <span class="absolute top-4 right-4 text-white text-2xl font-bold"
+                        style="color: #eee; text-shadow: 1px 1px 2px #000">
+                        No. 4
+                    </span>
+                    <img class="z-0 w-full max-h-52 md:max-h-72 object-cover" loading="lazy" src="https://folyd.com/2d2d/static/s1/4/vs.png" alt="云原生时代的中外 API 网关之争" />
+                </div>
+                <div class="mt-4 text-2xl text-black">
+                    <div
+                        class="zine-card-title mb-2 font-bold line-clamp-2 group-hover:underline decoration-8 underline-offset-1 decoration-primary">
+                        云原生时代的中外 API 网关之争
+                    </div>
+                </div>
+            </a>
+            <div class="flex items-center justify-between text-base text-gray-500">
+                <span class="zine-card-date">2022-01-13</span>
+                <div class="flex items-center">
+    <a class="inline-flex items-center px-2 py-1 !text-gray-500 rounded hover:bg-gray-200 hover:!no-underline" href="https://folyd.com/2d2d/@folyd">
+        <img class="!m-0 !p-1 w-7 h-7 rounded-full object-cover" src="https://folyd.com/2d2d/static/avatar/folyd.jpg" alt="avatar" loading="lazy">
+        <span>
+            Folyd
+            </span>
+    </a>
+    </div>
+
+            </div>
+        </div>
+        <hr>
+        <div class="relative pt-6 pb-4 sm:px-8 transition ease-in-out sm:hover:scale-110 duration-500 border-gray-200">
+            <a class="group" href="https://folyd.com/2d2d/s1/coreos">
+            <div class="zine-cover relative">
+                    <span class="absolute top-4 right-4 text-white text-2xl font-bold"
+                        style="color: #eee; text-shadow: 1px 1px 2px #000">
+                        No. 5
+                    </span>
+                    <img class="z-0 w-full max-h-52 md:max-h-72 object-cover" loading="lazy" src="https://folyd.com/2d2d/static/s1/5/product.png" alt="云原生的一代传奇 CoreOS" />
+                </div>
+                <div class="mt-4 text-2xl text-black">
+                    <div
+                        class="zine-card-title mb-2 font-bold line-clamp-2 group-hover:underline decoration-8 underline-offset-1 decoration-primary">
+                        云原生的一代传奇 CoreOS
+                    </div>
+                </div>
+            </a>
+            <div class="flex items-center justify-between text-base text-gray-500">
+                <span class="zine-card-date">2022-01-20</span>
+                <div class="flex items-center">
+    <a class="inline-flex items-center px-2 py-1 !text-gray-500 rounded hover:bg-gray-200 hover:!no-underline" href="https://folyd.com/2d2d/@folyd">
+        <img class="!m-0 !p-1 w-7 h-7 rounded-full object-cover" src="https://folyd.com/2d2d/static/avatar/folyd.jpg" alt="avatar" loading="lazy">
+        <span>
+            Folyd
+            </span>
+    </a>
+    </div>
+
+            </div>
+        </div>
+        <hr>
+        <div class="relative pt-6 pb-4 sm:px-8 transition ease-in-out sm:hover:scale-110 duration-500 border-gray-200">
+            <a class="group" href="https://folyd.com/2d2d/s1/docker">
+            <div class="zine-cover relative">
+                    <span class="absolute top-4 right-4 text-white text-2xl font-bold"
+                        style="color: #eee; text-shadow: 1px 1px 2px #000">
+                        No. 6
+                    </span>
+                    <img class="z-0 w-full max-h-52 md:max-h-72 object-cover" loading="lazy" src="https://folyd.com/2d2d/static/s1/6/docker.jpeg" alt="一封 Docker 公司的来信" />
+                </div>
+                <div class="mt-4 text-2xl text-black">
+                    <div
+                        class="zine-card-title mb-2 font-bold line-clamp-2 group-hover:underline decoration-8 underline-offset-1 decoration-primary">
+                        一封 Docker 公司的来信
+                    </div>
+                </div>
+            </a>
+            <div class="flex items-center justify-between text-base text-gray-500">
+                <span class="zine-card-date">2022-01-27</span>
+                <div class="flex items-center">
+    <a class="inline-flex items-center px-2 py-1 !text-gray-500 rounded hover:bg-gray-200 hover:!no-underline" href="https://folyd.com/2d2d/@folyd">
+        <img class="!m-0 !p-1 w-7 h-7 rounded-full object-cover" src="https://folyd.com/2d2d/static/avatar/folyd.jpg" alt="avatar" loading="lazy">
+        <span>
+            Folyd
+            </span>
+    </a>
+    </div>
+
+            </div>
+        </div>
+        <hr>
+        <div class="relative pt-6 pb-4 sm:px-8 transition ease-in-out sm:hover:scale-110 duration-500 border-gray-200">
+            <a class="group" href="https://folyd.com/2d2d/s1/rancher">
+            <div class="zine-cover relative">
+                    <span class="absolute top-4 right-4 text-white text-2xl font-bold"
+                        style="color: #eee; text-shadow: 1px 1px 2px #000">
+                        No. 7
+                    </span>
+                    <img class="z-0 w-full max-h-52 md:max-h-72 object-cover" loading="lazy" src="https://folyd.com/2d2d/static/s1/7/rancher.png" alt="云农场的放牧人 Rancher" />
+                </div>
+                <div class="mt-4 text-2xl text-black">
+                    <div
+                        class="zine-card-title mb-2 font-bold line-clamp-2 group-hover:underline decoration-8 underline-offset-1 decoration-primary">
+                        云农场的放牧人 Rancher
+                    </div>
+                </div>
+            </a>
+            <div class="flex items-center justify-between text-base text-gray-500">
+                <span class="zine-card-date">2022-02-10</span>
+                <div class="flex items-center">
+    <a class="inline-flex items-center px-2 py-1 !text-gray-500 rounded hover:bg-gray-200 hover:!no-underline" href="https://folyd.com/2d2d/@folyd">
+        <img class="!m-0 !p-1 w-7 h-7 rounded-full object-cover" src="https://folyd.com/2d2d/static/avatar/folyd.jpg" alt="avatar" loading="lazy">
+        <span>
+            Folyd
+            </span>
+    </a>
+    </div>
+
+            </div>
+        </div>
+        <hr>
+        <div class="relative pt-6 pb-4 sm:px-8 transition ease-in-out sm:hover:scale-110 duration-500 border-gray-200">
+            <a class="group" href="https://folyd.com/2d2d/s1/mesos">
+            <div class="zine-cover relative">
+                    <span class="absolute top-4 right-4 text-white text-2xl font-bold"
+                        style="color: #eee; text-shadow: 1px 1px 2px #000">
+                        No. 8
+                    </span>
+                    <img class="z-0 w-full max-h-52 md:max-h-72 object-cover" loading="lazy" src="https://folyd.com/2d2d/static/s1/8/d2iq.png" alt="曾经 Mesos 背后的公司，如今在干嘛?" />
+                </div>
+                <div class="mt-4 text-2xl text-black">
+                    <div
+                        class="zine-card-title mb-2 font-bold line-clamp-2 group-hover:underline decoration-8 underline-offset-1 decoration-primary">
+                        曾经 Mesos 背后的公司，如今在干嘛?
+                    </div>
+                </div>
+            </a>
+            <div class="flex items-center justify-between text-base text-gray-500">
+                <span class="zine-card-date">2022-02-18</span>
+                <div class="flex items-center">
+    <a class="inline-flex items-center px-2 py-1 !text-gray-500 rounded hover:bg-gray-200 hover:!no-underline" href="https://folyd.com/2d2d/@folyd">
+        <img class="!m-0 !p-1 w-7 h-7 rounded-full object-cover" src="https://folyd.com/2d2d/static/avatar/folyd.jpg" alt="avatar" loading="lazy">
+        <span>
+            Folyd
+            </span>
+    </a>
+    </div>
+
+            </div>
+        </div>
+        <hr>
+        <div class="relative pt-6 pb-4 sm:px-8 transition ease-in-out sm:hover:scale-110 duration-500 border-gray-200">
+            <a class="group" href="https://folyd.com/2d2d/s1/mirantis">
+            <div class="zine-cover relative">
+                    <span class="absolute top-4 right-4 text-white text-2xl font-bold"
+                        style="color: #eee; text-shadow: 1px 1px 2px #000">
+                        No. 9
+                    </span>
+                    <img class="z-0 w-full max-h-52 md:max-h-72 object-cover" loading="lazy" src="https://folyd.com/2d2d/static/s1/9/mirantis.png" alt="收购 Docker 企业业务的 Mirantis 是什么来路？" />
+                </div>
+                <div class="mt-4 text-2xl text-black">
+                    <div
+                        class="zine-card-title mb-2 font-bold line-clamp-2 group-hover:underline decoration-8 underline-offset-1 decoration-primary">
+                        收购 Docker 企业业务的 Mirantis 是什么来路？
+                    </div>
+                </div>
+            </a>
+            <div class="flex items-center justify-between text-base text-gray-500">
+                <span class="zine-card-date">2022-02-25</span>
+                <div class="flex items-center">
+    <a class="inline-flex items-center px-2 py-1 !text-gray-500 rounded hover:bg-gray-200 hover:!no-underline" href="https://folyd.com/2d2d/@folyd">
+        <img class="!m-0 !p-1 w-7 h-7 rounded-full object-cover" src="https://folyd.com/2d2d/static/avatar/folyd.jpg" alt="avatar" loading="lazy">
+        <span>
+            Folyd
+            </span>
+    </a>
+    </div>
+
+            </div>
+        </div>
+        <hr>
+        <div class="relative pt-6 pb-4 sm:px-8 transition ease-in-out sm:hover:scale-110 duration-500 border-gray-200">
+            <a class="group" href="https://folyd.com/2d2d/s1/why">
+            <div class="zine-cover relative">
+                    <span class="absolute top-4 right-4 text-white text-2xl font-bold"
+                        style="color: #eee; text-shadow: 1px 1px 2px #000">
+                        No. 10
+                    </span>
+                    <img class="z-0 w-full max-h-52 md:max-h-72 object-cover" loading="lazy" src="https://folyd.com/2d2d/static/s1/10/why.png" alt="为什么要写《TO-D 杂志》？" />
+                </div>
+                <div class="mt-4 text-2xl text-black">
+                    <div
+                        class="zine-card-title mb-2 font-bold line-clamp-2 group-hover:underline decoration-8 underline-offset-1 decoration-primary">
+                        为什么要写《TO-D 杂志》？
+                    </div>
+                </div>
+            </a>
+            <div class="flex items-center justify-between text-base text-gray-500">
+                <span class="zine-card-date">2022-03-20</span>
+                <div class="flex items-center">
+    <a class="inline-flex items-center px-2 py-1 !text-gray-500 rounded hover:bg-gray-200 hover:!no-underline" href="https://folyd.com/2d2d/@folyd">
+        <img class="!m-0 !p-1 w-7 h-7 rounded-full object-cover" src="https://folyd.com/2d2d/static/avatar/folyd.jpg" alt="avatar" loading="lazy">
+        <span>
+            Folyd
+            </span>
+    </a>
+    </div>
+
+            </div>
+        </div>
+        </div>
+</div>
+</main>
+    <footer class="relative">
+        <div class="tw-bg-neutral-900 tw-p-10 tw-pt-20 tw-text-slate-300 tw-translate-y-[-8rem]">
+    <div class="tw-flex tw-justify-center tw-mb-28 tw-top-16 tw-font-bold">
+        <div class="tw-text-sm md:tw-text-2xl tw-border-solid tw-border-2 tw-border-[#ffb52f] tw-py-3">
+            <span class="text-main bg-primary tw-p-4">订阅方式：</span>
+            <span class="tw-px-2 md:tw-px-4">
+                <a class="hover:underline" href="https://folyd.com/2d2d/feed.xml">RSS</a>、
+                <a class="hover:underline" href="https://t.me/tod_magazine">Telegram 频道</a>
+            </span>
+        </div>
+    </div>
+    <div class="tw-container tw-mx-auto tw-flex tw-flex-col sm:tw-flex-row">
+        <div class="tw-text-sm tw-max-w-sm">
+            <div class="bg-primary tw-w-12 tw-h-5 tw-my-4"></div>
+            <a class="tw-text-4xl tw-font-bold tw-text-slate-100" href="https://folyd.com/2d2d/">TO-D 杂志</a>
+            <div class="tw-py-6">
+                专注于探讨全球 To-D 领域相关产品、创业公司、融资等资讯的专栏杂志。
+            </div>
+        </div>
+        <div class="tw-flex tw-flex-col sm:tw-flex-row sm:tw-justify-around tw-grow">
+            <div class="tw-pt-12 sm:tw-pt-0">
+                <div class="bg-primary tw-w-5 tw-h-5 tw-my-4"></div>
+                <div class="tw-text-xl tw-font-bold tw-mb-4">责任编辑</div>
+                <a class="tw-my-2 tw-block hover:underline" href="https://folyd.com">@Folyd</a>
+            </div>
+            <div class="tw-pt-12 sm:tw-pt-0">
+                <div class="bg-primary tw-w-5 tw-h-5 tw-my-4"></div>
+                <div class="tw-text-xl tw-font-bold tw-mb-4">更多</div>
+                <a class="tw-my-2 tw-block hover:underline" href="https://folyd.com/2d2d/about">关于杂志</a>
+                <a class="tw-my-2 tw-block hover:underline" href="https://folyd.com/2d2d/sponsor">赞助支持</a>
+                <a class="tw-my-2 tw-block hover:underline" href="https://folyd.com/2d2d/blog">博客</a>
+                <a class="tw-my-2 tw-block hover:underline" href="https://folyd.com/2d2d/faq">常见问题</a>
+                <a class="tw-my-2 tw-block hover:underline" href="https://github.com/zineland/2d2d">Github</a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="tw-absolute tw-bottom-0 tw-left-0 tw-right-0 tw-h-36 tw-bg-neutral-900">
+    <div class="tw-text-xs tw-text-slate-400 tw-text-center tw-mt-12">
+        Copyright © 2026 TO-D 杂志
+    </div>
+</div><a href="https://github.com/zineland"
+            class="absolute z-20 bottom-0 w-full text-center font-bold md:text-slate-100 md:opacity-10 md:hover:opacity-50 md:bg-transparent bg-primary p-2 text-main">
+            Proudly powered by Zine.
+        </a>
+    </footer>
+</body>
+<script src="https://folyd.com/2d2d/static/medium-zoom.min.js"></script>
+<script src="https://folyd.com/2d2d/static/zine.js"></script>
+</html>
