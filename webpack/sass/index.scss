@@ -23,6 +23,18 @@ body, html {
   background: #FFFFFF none no-repeat bottom;
 }
 
+// Homepage tiles: two per row below fullhd, so four tiles do not get squeezed.
+@media screen and (min-width: $tablet) and (max-width: $fullhd - 1px) {
+  .home-tiles {
+    flex-wrap: wrap;
+
+    .tile-card {
+      flex: none;
+      width: calc(50% - 30px); // minus .tile-card's horizontal margins
+    }
+  }
+}
+
 .page {
   display: flex;
   flex: 1 1 auto;

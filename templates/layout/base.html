@@ -33,7 +33,7 @@
                     <img src="/img/logo-white.svg" alt="folyd" style="margin:15px 0;height:12px;">
                 </a>
                 <nav class="nav">
-                    {% for id,item in bag("menu").items() %}
+                    {% for id,item in bag("menu").items() if item.icon %}
                     <a {% if this.is_child_of(item.path) %} class="active" {% endif %}
                        href="{{ item.path|url }}" title="{{ item.label + ' - ' + item.description }}">
                         <img class="nav-image-item" src="{{ item.icon|asseturl }}" alt="">
